@@ -1,0 +1,7 @@
+{
+  "name": "mundial-m8apps",
+  "account_id": "e0aceeabb02b9140383554a72c7d79b0",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "out", "not_found_handling": "404-page" },
+  "routes": [{ "pattern": "mundial.m8apps.com", "custom_domain": true }]
+}
